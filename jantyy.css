@@ -1,0 +1,116 @@
+/* Основные настройки шрифтов и фона */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #0f1115; /* Темно-графитовый фон */
+    color: #e1e1e1; /* Светло-серый текст для глаз */
+    line-height: 1.6;
+}
+
+/* Шапка сайта */
+header {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(to bottom, #161b22, #0f1115);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    letter-spacing: -1px;
+    color: #ffffff;
+}
+
+.school-info p {
+    color: #8b949e;
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+
+/* Кнопки соцсетей */
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.btn {
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #21262d;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    border: 1px solid #30363d;
+}
+
+.btn:hover {
+    background-color: #30363d;
+    border-color: #8b949e;
+    transform: translateY(-2px);
+}
+
+/* Секция портфолио */
+.portfolio-section {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.portfolio-section h2 {
+    border-bottom: 1px solid #30363d;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+    font-weight: 400;
+}
+
+/* Карточка проекта */
+.project-card {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.project-card h3 {
+    color: #58a6ff; /* Голубой акцент */
+    margin-bottom: 10px;
+}
+
+/* Контейнер для нейросети */
+.iframe-container {
+    margin-top: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #ffffff; /* Белый фон только для самого приложения внутри */
+    border: 1px solid #444;
+}
+
+/* Подвал */
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    color: #484f58;
+    font-size: 0.8rem;
+}
+
+/* Адаптивность для мобилок */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+    
+    .social-links {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .btn {
+        width: 80%;
+        text-align: center;
+    }
+}
